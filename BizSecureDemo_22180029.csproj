@@ -17,6 +17,14 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="7.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Areas\Search\Controllers\" />
+    <Folder Include="Areas\Search\Data\" />
+    <Folder Include="Areas\Search\Models\" />
+    <Folder Include="Areas\Search\Views\" />
   </ItemGroup>
 
 </Project>

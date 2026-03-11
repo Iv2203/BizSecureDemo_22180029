@@ -14,7 +14,8 @@
             <div class="d-flex gap-2">
                 @if (User.Identity?.IsAuthenticated ?? false)
                 {
-                    <a class="btn btn-outline-light btn-sm" asp-controller="Home" aspaction="Index">Landing</a>
+                    <a class="btn btn-outline-light btn-sm" asp-controller="Home" asp-action="Index">Landing</a>
+                    <a class="btn btn-outline-light btn-sm" asp-controller="Search" asp-action="Index">Menu</a>
                     <form asp-controller="Account" asp-action="Logout" method="post" class="dinline">
                         @Html.AntiForgeryToken()
                         <button type="submit" class="btn btn-outline-light btn-sm">Logout</button>
@@ -22,7 +23,7 @@
                 }
                 else
                 {
-                    <a class="btn btn-outline-light btn-sm" asp-controller="Account" aspaction="Login">Login</a>
+                    <a class="btn btn-outline-light btn-sm" asp-controller="Account" asp-action="Login">Login</a>
                 }
             </div>
         </div>
